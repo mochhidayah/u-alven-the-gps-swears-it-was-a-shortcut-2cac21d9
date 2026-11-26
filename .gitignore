@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# gps-shortcut entry: local scratch stays out of the repo
+*.local.txt
